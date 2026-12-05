@@ -1,3 +1,3 @@
-# Dangerously Offline - Server
+# Dangerously Offline
 
 Coming soon.
